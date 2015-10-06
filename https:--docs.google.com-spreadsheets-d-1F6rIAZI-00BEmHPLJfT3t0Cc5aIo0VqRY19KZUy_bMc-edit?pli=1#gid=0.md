@@ -1,1 +1,1 @@
-Welcome to the myLinux wiki!
+https://docs.google.com/spreadsheets/d/1F6rIAZI-00BEmHPLJfT3t0Cc5aIo0VqRY19KZUy_bMc/edit?pli=1#gid=0
